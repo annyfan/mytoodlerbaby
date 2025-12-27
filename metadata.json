@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Mon Petit CPE - Multilingual Toddler Book",
+  "description": "An interactive, multilingual picture book for toddlers starting daycare in Quebec, featuring Chinese, Pinyin, French, and English with AI-generated illustrations.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
